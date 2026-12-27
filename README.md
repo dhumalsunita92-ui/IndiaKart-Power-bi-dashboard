@@ -1,3 +1,9 @@
+[India Kart.zip](https://github.com/user-attachments/files/36891064/India.Kart.zip)
+<img width="602" height="367" alt="Screenshot 2026-12-26 142439" src="https://github.com/user-attachments/assets/fd6fe6de-f9e9-4d7e-98fd-deab2b5d87ef" />
+<img width="601" height="368" alt="Screenshot 2026-12-26 142425" src="https://github.com/user-attachments/assets/4735dc86-cd77-4f6a-a09e-6954c599078c" />
+<img width="602" height="368" alt="Screenshot 2026-12-26 142405" src="https://github.com/user-attachments/assets/509e251f-79c7-4ea2-ab6b-ea737fe92dde" />
+<img width="606" height="368" alt="Screenshot 2026-12-26 142352" src="https://github.com/user-attachments/assets/0ceb1075-5cb0-4dc4-ad80-a8dd8903875a" />
+<img width="608" height="368" alt="Screenshot 2026-12-27 144657" src="https://github.com/user-attachments/assets/b62a1a45-28b0-4708-aa1b-f76188e705f0" />
 IndiaKart : E-Commerce Sales Analytics Project
 
 Key objectives:
